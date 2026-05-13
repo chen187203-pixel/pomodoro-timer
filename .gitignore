@@ -1,0 +1,9 @@
+# Build output
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+
+# Config with local paths
+pomodoro_config.json
